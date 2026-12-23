@@ -1,0 +1,4 @@
+plan_id,plan_name,monthly_price,max_screens,video_quality,ads_included,download_allowed
+1,Basic,6.99,1,SD,True,False
+2,Standard,15.49,2,HD,False,True
+3,Premium,22.99,4,UHD + HDR,False,True
