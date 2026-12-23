@@ -1,0 +1,4 @@
+-- 37 SQL Business Questions (Tier A/B/C)
+-- See database/sql_solutions.sql for answers.
+-- A1-A15 Intermediate | B1-B12 Advanced | C1-C10 Expert
+-- Full question list is in the project documentation.
