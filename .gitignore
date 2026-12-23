@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+node_modules/
+.DS_Store
+*.log
+data/raw/viewing_activity.csv
+data/processed/viewing_activity.csv
+data/raw/payments.csv
+data/processed/payments.csv
+models/*.pkl
