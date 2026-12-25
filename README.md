@@ -6,6 +6,16 @@ Modeled on Netflix's subscription business. Combines relational data engineering
 
 ---
 
+## 🚀 Live Demo
+
+**Streamlit Cloud:** [Open the live app](https://novaaaa69-netflix-customer-intelligence-ai--appdashboard-9ydapl.streamlit.app/)
+
+```
+https://novaaaa69-netflix-customer-intelligence-ai--appdashboard-9ydapl.streamlit.app/
+```
+
+---
+
 ## Status
 
 | Deliverable | Status |
@@ -22,6 +32,7 @@ Modeled on Netflix's subscription business. Combines relational data engineering
 | Automated test suite (`tests/test_platform.py`) | Done |
 | Model evaluation report | Done |
 | Dataset Dictionary + PRD | Done |
+| **Live deployment (Streamlit Cloud)** | Done |
 
 ---
 
@@ -154,6 +165,8 @@ Netflix_Customer_Intelligence_Platform/
 ## Portfolio Blurb
 
 Designed and built a full-stack customer intelligence platform modeled on Netflix's subscription business: normalized PostgreSQL schema, 37 advanced SQL analyses, three production-style ML models (churn AUC 0.93, K-Means segmentation, CLV R2 0.82), and a generative-AI analytics copilot with secured text-to-SQL, RAG over support text, and automated retention recommendations — deployed via a multi-page Streamlit application.
+
+**Live demo:** https://novaaaa69-netflix-customer-intelligence-ai--appdashboard-9ydapl.streamlit.app/
 
 ---
 
