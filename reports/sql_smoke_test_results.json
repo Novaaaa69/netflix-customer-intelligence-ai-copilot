@@ -1,0 +1,126 @@
+{
+  "A5_churn_rate": {
+    "status": "OK",
+    "rows": 1,
+    "preview": [
+      {
+        "churn_rate_pct": 38.73,
+        "churned_customers": 3117.0,
+        "total_customers": 8048
+      }
+    ]
+  },
+  "A2_plan_distribution": {
+    "status": "OK",
+    "rows": 3,
+    "preview": [
+      {
+        "plan_name": "Standard",
+        "customers": 2499
+      },
+      {
+        "plan_name": "Basic",
+        "customers": 2205
+      },
+      {
+        "plan_name": "Premium",
+        "customers": 1632
+      }
+    ]
+  },
+  "A7_tickets_by_category": {
+    "status": "OK",
+    "rows": 8,
+    "preview": [
+      {
+        "category": "Billing",
+        "ticket_count": 1308
+      },
+      {
+        "category": "Streaming Quality",
+        "ticket_count": 1177
+      },
+      {
+        "category": "Payment Failure",
+        "ticket_count": 1058
+      },
+      {
+        "category": "Account Access",
+        "ticket_count": 1015
+      },
+      {
+        "category": "Cancellation",
+        "ticket_count": 877
+      }
+    ]
+  },
+  "A10_total_revenue": {
+    "status": "OK",
+    "rows": 1,
+    "preview": [
+      {
+        "total_lifetime_revenue": 2684041.84
+      }
+    ]
+  },
+  "B9_failure_rate_by_method": {
+    "status": "OK",
+    "rows": 5,
+    "preview": [
+      {
+        "payment_method": "Gift Card",
+        "total_payments": 40281,
+        "failed": 2379.0,
+        "failure_rate_pct": 5.91
+      },
+      {
+        "payment_method": "Mobile Payment",
+        "total_payments": 40643,
+        "failed": 2400.0,
+        "failure_rate_pct": 5.91
+      },
+      {
+        "payment_method": "PayPal",
+        "total_payments": 40621,
+        "failed": 2366.0,
+        "failure_rate_pct": 5.82
+      },
+      {
+        "payment_method": "Credit Card",
+        "total_payments": 40560,
+        "failed": 2313.0,
+        "failure_rate_pct": 5.7
+      },
+      {
+        "payment_method": "Debit Card",
+        "total_payments": 40126,
+        "failed": 2266.0,
+        "failure_rate_pct": 5.65
+      }
+    ]
+  },
+  "C2_plan_profitability": {
+    "status": "OK",
+    "rows": 3,
+    "preview": [
+      {
+        "plan_name": "Standard",
+        "total_customers": 3652,
+        "total_revenue": 922048.7,
+        "churn_rate": 0.332
+      },
+      {
+        "plan_name": "Premium",
+        "total_customers": 2371,
+        "total_revenue": 903171.91,
+        "churn_rate": 0.312
+      },
+      {
+        "plan_name": "Basic",
+        "total_customers": 3238,
+        "total_revenue": 375425.73,
+        "churn_rate": 0.39
+      }
+    ]
+  }
+}

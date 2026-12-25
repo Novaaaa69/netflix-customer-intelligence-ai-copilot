@@ -1,0 +1,23 @@
+{
+  "customer_lifetime_value": 1.5037095919478882,
+  "customer_tenure_days": 1.2204850849126676,
+  "login_frequency": 0.5055736895157286,
+  "failed_payment_rate": 0.4577735470897928,
+  "monthly_price": 0.38446311840581093,
+  "plan_enc": 0.23147320538007718,
+  "support_ticket_count": 0.19067872446730444,
+  "failed_payment_count": 0.1506562474287266,
+  "avg_customer_satisfaction": 0.11594496313476196,
+  "engagement_score": 0.07755565867464301,
+  "monthly_watch_time_trend": 0.05853200376737715,
+  "avg_completion": 0.0463717167420522,
+  "plan_changes": 0.04369729251788403,
+  "total_watch_minutes": 0.04053366759681925,
+  "total_sessions": 0.03882320374805281,
+  "days_since_last_activity": 0.03603865285186591,
+  "avg_watch_time_per_session": 0.03145970420142922,
+  "country_enc": 0.02439797937765977,
+  "age": 0.02271139398988132,
+  "acq_enc": 0.02100925615720077,
+  "gender_enc": 0.0030676240435048496
+}

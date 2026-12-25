@@ -1,12 +1,28 @@
-.venv/
-__pycache__/
-*.pyc
+# Environment & secrets
 .env
-node_modules/
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# OS / Editor
 .DS_Store
-*.log
-data/raw/viewing_activity.csv
-data/processed/viewing_activity.csv
-data/raw/payments.csv
-data/processed/payments.csv
-models/*.pkl
+Thumbs.db
+
+# Large datasets & model binaries
+data/raw/*.csv
+data/processed/*.csv
+!data/raw/subscription_plans.csv
+!data/processed/subscription_plans.csv
+*.pkl

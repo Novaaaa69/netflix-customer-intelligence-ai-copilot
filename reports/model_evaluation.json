@@ -1,0 +1,100 @@
+{
+  "generated_at": "2026-12-21T18:06:14.445457",
+  "n_customers": 8048,
+  "churn_rate": 0.38730119284294234,
+  "churn_model": {
+    "best_model": "GradientBoosting",
+    "metrics": {
+      "LogisticRegression": {
+        "accuracy": 0.8192546583850931,
+        "precision": 0.811214953271028,
+        "recall": 0.6955128205128205,
+        "f1": 0.7489214840379638,
+        "roc_auc": 0.8721573178342956
+      },
+      "RandomForest": {
+        "accuracy": 0.8291925465838509,
+        "precision": 0.8869179600886918,
+        "recall": 0.6410256410256411,
+        "f1": 0.7441860465116279,
+        "roc_auc": 0.9003257138399128
+      },
+      "GradientBoosting": {
+        "accuracy": 0.8726708074534162,
+        "precision": 0.9021113243761996,
+        "recall": 0.7532051282051282,
+        "f1": 0.8209606986899564,
+        "roc_auc": 0.9268655406459667
+      }
+    }
+  },
+  "segmentation": {
+    "n_clusters": 4,
+    "silhouette_scores": {
+      "3": 0.21460095140380583,
+      "4": 0.21548931560126064,
+      "5": 0.18066488547369502,
+      "6": 0.1859433357092177,
+      "7": 0.18690733141339355
+    },
+    "segment_names": {
+      "3": "High-Value Loyal",
+      "1": "At-Risk Low-Engagement",
+      "2": "Newer / Developing",
+      "0": "Steady Core"
+    },
+    "profiles": [
+      {
+        "segment": 0,
+        "engagement_score": 0.5857372839329261,
+        "customer_lifetime_value": 347.34686449060337,
+        "churned": 0.5202769535113749,
+        "customer_tenure_days": 861.0494559841741,
+        "avg_customer_satisfaction": 2.390166501813386,
+        "count": 1011
+      },
+      {
+        "segment": 1,
+        "engagement_score": 0.5421096610987612,
+        "customer_lifetime_value": 285.6281675062972,
+        "churned": 0.7531486146095718,
+        "customer_tenure_days": 793.5919395465995,
+        "avg_customer_satisfaction": 3.6468513853904283,
+        "count": 1588
+      },
+      {
+        "segment": 2,
+        "engagement_score": 0.5954161077393844,
+        "customer_lifetime_value": 198.81526185421092,
+        "churned": 0.2636234961075725,
+        "customer_tenure_days": 526.8170559094126,
+        "avg_customer_satisfaction": 3.5611553432413308,
+        "count": 2826
+      },
+      {
+        "segment": 3,
+        "engagement_score": 0.6025645717682833,
+        "customer_lifetime_value": 502.26637438048033,
+        "churned": 0.24780785360274496,
+        "customer_tenure_days": 1125.200914982844,
+        "avg_customer_satisfaction": 3.5590767568941417,
+        "count": 2623
+      }
+    ]
+  },
+  "clv_model": {
+    "best_model": "RandomForest",
+    "metrics": {
+      "LinearRegression": {
+        "mae": 87.17229193984954,
+        "rmse": 122.11287312474039,
+        "r2": 0.7216879291153043
+      },
+      "RandomForest": {
+        "mae": 56.59830901801714,
+        "rmse": 99.64101275347504,
+        "r2": 0.8146957373531838
+      }
+    }
+  }
+}
