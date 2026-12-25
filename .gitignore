@@ -19,10 +19,3 @@ env/
 # OS / Editor
 .DS_Store
 Thumbs.db
-
-# Large datasets & model binaries
-data/raw/*.csv
-data/processed/*.csv
-!data/raw/subscription_plans.csv
-!data/processed/subscription_plans.csv
-*.pkl
